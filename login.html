@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO метатеги -->
+  <meta name="description" content="Вход в личный кабинет DataLab">
+  <meta name="keywords" content="DataLab, вход, личный кабинет, логин, пароль">
+  <title>DataLab — Вход</title>
+  <link rel="icon" href="Images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header>
+    <a class="logo" href="index.html">DataLab</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="tables.html">Электронные таблицы</a></li>
+        <li><a href="db.html">Базы данных</a></li>
+        <li><a href="test.html">Практикум и тесты</a></li>
+      </ul>
+    </nav>
+    <div class="header-right">
+      <input class="search" type="search" placeholder="Поиск по курсу...">
+      <a class="btn btn-ghost" href="kabinet.html">Мой кабинет ↗</a>
+      <a class="btn-login" href="login.html">Вход</a>
+    </div>
+  </header>
+
+  <!-- Основное содержимое -->
+  <main>
+    <div class="grid">
+      <!-- Форма входа -->
+      <section class="test-shell">
+        <div class="test-label">Личный кабинет</div>
+        <h1 class="test-title">Вход в DataLab</h1>
+        <p style="margin-bottom:18px">Введи email и пароль, чтобы продолжить обучение.</p>
+
+        <form action="kabinet.html" method="get">
+          <div class="login-field">
+            <span class="key">@</span>
+            <input type="email" name="email" placeholder="Email" required>
+          </div>
+
+          <div class="login-field">
+            <span class="key">🔒</span>
+            <input type="password" name="password" placeholder="Пароль" required>
+          </div>
+
+          <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+            <button class="btn" type="submit">Войти</button>
+            <a class="btn btn-ghost" href="kabinet.html">Забыли пароль?</a>
+          </div>
+        </form>
+
+        <p style="margin-top:18px;font-size:.85rem">
+          Нет аккаунта? <a href="kabinet.html">Зарегистрироваться</a>
+        </p>
+      </section>
+
+      <!-- Боковая панель -->
+      <aside>
+        <div class="side-block blue">
+          <h2 style="font-size:.95rem">Это демо-вход</h2>
+          <p style="font-size:.85rem">В учебной версии форма не проверяет пароль и просто ведёт в личный кабинет.</p>
+        </div>
+
+        <div class="side-block">
+          <h2 style="font-size:.95rem">Зачем нужен вход?</h2>
+          <ul class="lesson-list">
+            <li>✓ Прогресс сохраняется</li>
+            <li>✓ Доступ к тестам</li>
+            <li>✓ Достижения и баллы</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer>
+    <div>
+      <div class="logo">DataLab</div>
+      <p>Данные понятны каждому.</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">11 класс · Информатика</a></li>
+        <li><a href="urok.html">Справочник формул</a></li>
+        <li><a href="test.html">Практикум</a></li>
+        <li><a href="kabinet.html">Мой кабинет</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+</body>
+</html>
