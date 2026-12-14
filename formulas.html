@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Справочник формул DataLab: СУММ, СРЗНАЧ, ЕСЛИ, СЧЁТЕСЛИ">
+  <meta name="keywords" content="DataLab, справочник, формулы, СУММ, СРЗНАЧ, ЕСЛИ, Excel">
+  <title>DataLab — Справочник формул</title>
+  <link rel="icon" href="Images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header>
+    <a class="logo" href="index.html">DataLab</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="tables.html">Электронные таблицы</a></li>
+        <li><a href="db.html">Базы данных</a></li>
+        <li><a href="test.html">Практикум и тесты</a></li>
+      </ul>
+    </nav>
+    <div class="header-right">
+      <input class="search" type="search" placeholder="Поиск по курсу...">
+      <a class="btn btn-ghost" href="kabinet.html">Мой кабинет ↗</a>
+    </div>
+  </header>
+
+  <!-- Основное содержимое -->
+  <main>
+    <div class="grid">
+      <article>
+        <div class="hero-kicker">Справочник</div>
+        <h1>Справочник формул</h1>
+        <p>Шпаргалка по базовым функциям электронных таблиц. Держи под рукой во время практики.</p>
+
+        <section class="card" style="margin-top:24px">
+          <h2>Статистические и математические</h2>
+          <table class="lesson-table">
+            <thead>
+              <tr>
+                <th>Функция</th>
+                <th>Что делает</th>
+                <th>Пример</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>СУММ</td>
+                <td>Складывает числа в диапазоне</td>
+                <td>=СУММ(B2:B10)</td>
+              </tr>
+              <tr>
+                <td>СРЗНАЧ</td>
+                <td>Среднее арифметическое</td>
+                <td>=СРЗНАЧ(B2:B10)</td>
+              </tr>
+              <tr>
+                <td>МАКС / МИН</td>
+                <td>Максимум и минимум</td>
+                <td>=МАКС(B2:B10)</td>
+              </tr>
+              <tr>
+                <td>СЧЁТЕСЛИ</td>
+                <td>Считает ячейки по условию</td>
+                <td>=СЧЁТЕСЛИ(C2:C10; "5")</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="card">
+          <h2>Логические</h2>
+          <table class="lesson-table">
+            <thead>
+              <tr>
+                <th>Функция</th>
+                <th>Что делает</th>
+                <th>Пример</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>ЕСЛИ</td>
+                <td>Возвращает одно из двух значений по условию</td>
+                <td>=ЕСЛИ(B2&gt;=4; "Зачёт"; "Незачёт")</td>
+              </tr>
+              <tr>
+                <td>И</td>
+                <td>Все условия истинны</td>
+                <td>=И(B2&gt;=4; C2&gt;=4)</td>
+              </tr>
+              <tr>
+                <td>ИЛИ</td>
+                <td>Хотя бы одно условие истинно</td>
+                <td>=ИЛИ(B2=5; C2=5)</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="card">
+          <h2>Полезные подсказки</h2>
+          <ul class="lesson-list">
+            <li>Аргументы разделяются точкой с запятой <code>;</code></li>
+            <li>Диапазон ячеек указывается через двоеточие <code>:</code></li>
+            <li>Формула всегда начинается со знака <code>=</code></li>
+            <li>Абсолютная ссылка закрепляется знаком доллара <code>$B$2</code></li>
+          </ul>
+          <details style="margin-top:14px">
+            <summary>Зачем нужны абсолютные ссылки?</summary>
+            <p>Чтобы при копировании формулы ссылка на ячейку не сдвигалась. Это удобно, когда есть одна таблица с константами.</p>
+          </details>
+        </section>
+
+        <section class="side-block lav" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px">
+          <div>
+            <h2 style="font-size:1.05rem;margin-bottom:4px">Готов применить?</h2>
+            <p>Пройди тест и закрепи материал.</p>
+          </div>
+          <a class="btn" href="test.html">Пройти тест →</a>
+        </section>
+      </article>
+
+      <aside>
+        <div class="side-block">
+          <h2 style="font-size:.95rem">Содержание</h2>
+          <ol class="lesson-list">
+            <li>Статистические функции</li>
+            <li>Логические функции</li>
+            <li>Полезные подсказки</li>
+          </ol>
+        </div>
+        <div class="side-block blue">
+          <h2 style="font-size:.95rem">Совет</h2>
+          <p style="font-size:.85rem">Держи эту страницу открытой в соседней вкладке, пока решаешь тест.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer>
+    <div>
+      <div class="logo">DataLab</div>
+      <p>Данные понятны каждому.</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">11 класс · Информатика</a></li>
+        <li><a href="urok.html">Справочник формул</a></li>
+        <li><a href="test.html">Практикум</a></li>
+        <li><a href="kabinet.html">Мой кабинет</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+</body>
+</html>
