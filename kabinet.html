@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Личный кабинет ученика DataLab: статистика обучения, достижения и результаты тестов">
+  <meta name="keywords" content="DataLab, личный кабинет, прогресс обучения, результаты тестов">
+  <title>DataLab — Личный кабинет</title>
+  <link rel="icon" href="Images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header>
+    <a class="logo" href="index.html">DataLab</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="tables.html">Электронные таблицы</a></li>
+        <li><a href="db.html">Базы данных</a></li>
+        <li><a href="test.html">Практикум и тесты</a></li>
+      </ul>
+    </nav>
+    <div class="header-right">
+      <input class="search" type="search" placeholder="Поиск по курсу...">
+      <a class="btn btn-ghost" href="kabinet.html">Мой кабинет ↗</a>
+    </div>
+  </header>
+
+  <!-- Основное содержимое -->
+  <main>
+    <!-- Профиль -->
+    <section>
+      <div class="profile-head">
+        <div class="avatar">СИ</div>
+        <div>
+          <h1>София Иванова</h1>
+          <p>Ученица 11 класса · Направление: Информатика и анализ данных</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Статистика -->
+    <section>
+      <h2>Моя статистика</h2>
+      <div class="stat-grid">
+        <div class="stat"><b>2 / 18</b>Пройдено уроков</div>
+        <div class="stat"><b>2</b>Решено тестов</div>
+        <div class="stat"><b>85%</b>Средний результат</div>
+        <div class="stat"><b>4</b>Дней подряд</div>
+      </div>
+    </section>
+
+    <!-- Прогресс обучения -->
+    <section style="margin-top:32px">
+      <h2>Прогресс обучения</h2>
+      <div class="card">
+        <h3>Электронные таблицы</h3>
+        <div class="progress" style="background:var(--line)">
+          <span style="width:17%"></span>
+        </div>
+        <p style="font-size:.85rem">Пройдено 2 из 12 уроков</p>
+      </div>
+      <div class="card">
+        <h3>Базы данных</h3>
+        <div class="progress" style="background:var(--line)">
+          <span style="width:0%"></span>
+        </div>
+        <p style="font-size:.85rem">Пройдено 0 из 10 уроков</p>
+      </div>
+    </section>
+
+    <!-- Таблица результатов -->
+    <section style="margin-top:32px">
+      <h2>Результаты тестов</h2>
+      <table>
+        <caption style="text-align:left;margin-bottom:10px;color:var(--text-2)">История прохождения контрольных заданий</caption>
+        <thead>
+          <tr>
+            <th>Тест</th>
+            <th>Раздел</th>
+            <th>Дата</th>
+            <th>Баллы</th>
+            <th>Результат</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Основы электронных таблиц</td>
+            <td>Электронные таблицы</td>
+            <td>11 февраля 2026</td>
+            <td>17 из 20</td>
+            <td><span class="pill ok">85%</span></td>
+          </tr>
+          <tr>
+            <td>Ячейки и ссылки</td>
+            <td>Электронные таблицы</td>
+            <td>10 февраля 2026</td>
+            <td>7 из 10</td>
+            <td><span class="pill warn">70%</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Достижения -->
+    <aside class="side-block lav" style="margin-top:32px">
+      <h3>Достижения</h3>
+      <ul class="lesson-list">
+        <li><strong>Первый шаг</strong> — завершён первый урок</li>
+        <li><strong>Точный расчёт</strong> — тест сдан без единой ошибки</li>
+      </ul>
+    </aside>
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer>
+    <div>
+      <div class="logo">DataLab</div>
+      <p>Данные понятны каждому.</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">11 класс · Информатика</a></li>
+        <li><a href="urok.html">Справочник формул</a></li>
+        <li><a href="test.html">Практикум</a></li>
+        <li><a href="kabinet.html">Мой кабинет</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+</body>
+</html>

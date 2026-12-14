@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO метатеги -->
+  <meta name="description" content="Урок DataLab: функции СУММ, СРЗНАЧ и ЕСЛИ в электронных таблицах">
+  <meta name="keywords" content="DataLab, урок, СУММ, СРЗНАЧ, ЕСЛИ, синтаксис формул">
+  <title>DataLab — Функции СУММ, СРЗНАЧ и ЕСЛИ</title>
+  <link rel="icon" href="Images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header>
+    <a class="logo" href="index.html">DataLab</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="tables.html" class="active">Электронные таблицы</a></li>
+        <li><a href="db.html">Базы данных</a></li>
+        <li><a href="test.html">Практикум и тесты</a></li>
+      </ul>
+    </nav>
+    <div class="header-right">
+      <input class="search" type="search" placeholder="Поиск по курсу...">
+      <a class="btn btn-ghost" href="kabinet.html">Мой кабинет ↗</a>
+    </div>
+  </header>
+
+  <!-- Основное содержимое -->
+  <main>
+    <div class="grid">
+      <!-- Урок -->
+      <article>
+        <div class="hero-kicker">Урок 03 · 25 минут</div>
+        <h1>Функции СУММ, СРЗНАЧ и ЕСЛИ</h1>
+        <p>Научись быстро считать итоги, находить среднее значение и принимать решения прямо в таблице. Основа анализа данных — три функции.</p>
+
+        <!-- Блок 1 -->
+        <section class="card" style="margin-top:24px">
+          <h2>01. Начнём с небольшой таблицы</h2>
+          <p>В ячейках B2:B6 хранятся оценки пяти учеников.</p>
+          <table class="lesson-table">
+            <thead>
+              <tr>
+                <th>№</th>
+                <th>Ученик</th>
+                <th>Оценка</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Иванов</td><td>4</td></tr>
+              <tr><td>2</td><td>Петров</td><td>5</td></tr>
+              <tr><td>3</td><td>Сидорова</td><td>4</td></tr>
+              <tr><td>4</td><td>Кузнецов</td><td>3</td></tr>
+              <tr><td>5</td><td>Смирнова</td><td>5</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Блок 2 -->
+        <section class="card">
+          <h2>02. Три функции, которые экономят время</h2>
+          <p><strong>СУММ</strong> — складывает все числа в диапазоне: <code>=СУММ(B2:B6)</code> → 21.</p>
+          <p><strong>СРЗНАЧ</strong> — находит среднее арифметическое: <code>=СРЗНАЧ(B2:B6)</code> → 4,2.</p>
+          <p><strong>ЕСЛИ</strong> — проверяет условие и возвращает одно из двух значений: <code>=ЕСЛИ(B2&gt;=4; "Зачёт"; "Незачёт")</code>.</p>
+        </section>
+
+        <!-- Блок 3 -->
+        <section class="card">
+          <h2>03. Теперь твоя очередь</h2>
+          <details>
+            <summary>Подсказка: как работает разделитель аргументов?</summary>
+            <p>В русскоязычной локализации аргументы внутри скобок разделяются точкой с запятой <code>;</code>, а диапазон ячеек указывается через двоеточие <code>:</code>.</p>
+          </details>
+          <p style="margin-top:14px">
+            <a class="btn" href="test.html">Перейти к практическому тесту →</a>
+          </p>
+        </section>
+
+        <!-- Баннер -->
+        <section class="side-block lav" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px">
+          <div>
+            <h2 style="font-size:1.05rem;margin-bottom:4px">Теория понятна? Пора закрепить.</h2>
+            <p>Ответь на несколько вопросов и проверь себя.</p>
+          </div>
+          <a class="btn" href="test.html">Пройти тест →</a>
+        </section>
+      </article>
+
+      <!-- Боковая панель -->
+      <aside>
+        <div class="side-block">
+          <h2 style="font-size:.95rem">В этом модуле</h2>
+          <ol class="lesson-list">
+            <li>Интерфейс и структура таблицы</li>
+            <li>Ссылки и адресация</li>
+            <li><strong>Функции СУММ, СРЗНАЧ и ЕСЛИ</strong></li>
+          </ol>
+        </div>
+
+        <div class="side-block blue">
+          <h2 style="font-size:.95rem">Открой Excel или Calc</h2>
+          <p style="font-size:.85rem">Повтори примеры по коду урока: так формулы станут понятнее и запомнятся лучше.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer>
+    <div>
+      <div class="logo">DataLab</div>
+      <p>Данные понятны каждому.</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">11 класс · Информатика</a></li>
+        <li><a href="urok.html">Справочник формул</a></li>
+        <li><a href="test.html">Практикум</a></li>
+        <li><a href="kabinet.html">Мой кабинет</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+</body>
+</html>

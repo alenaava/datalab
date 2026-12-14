@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Курс по реляционным базам данных DataLab: таблицы, ключи, связи и запросы">
+  <meta name="keywords" content="DataLab, базы данных, реляционная модель, первичный ключ, внешний ключ, SQL">
+  <title>DataLab — Базы данных</title>
+  <link rel="icon" href="Images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header>
+    <a class="logo" href="index.html">DataLab</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="tables.html">Электронные таблицы</a></li>
+        <li><a href="db.html" class="active">Базы данных</a></li>
+        <li><a href="test.html">Практикум и тесты</a></li>
+      </ul>
+    </nav>
+    <div class="header-right">
+      <input class="search" type="search" placeholder="Поиск по курсу...">
+      <a class="btn btn-ghost" href="kabinet.html">Мой кабинет ↗</a>
+    </div>
+  </header>
+
+  <!-- Основное содержимое -->
+  <main>
+    <div class="grid">
+      <!-- Контент курса -->
+      <div>
+        <div class="hero-kicker">Курс · 4 модуля · 10 уроков</div>
+        <h1>Базы данных</h1>
+        <p>Храни информацию осмысленно. Разбирайся, как устроены реляционные БД, и научись проектировать их с нуля.</p>
+        <a class="btn" href="urok.html" style="margin-top:16px">Продолжить обучение →</a>
+
+        <!-- Программа курса -->
+        <section style="margin-top:40px">
+          <h2>Программа курса</h2>
+
+          <article class="card">
+            <b>01</b>
+            <h3>Как устроены базы данных</h3>
+            <p>Таблицы, записи, поля, ключи. Первые запросы.</p>
+            <ul class="lesson-list">
+              <li><a href="urok.html">Что такое реляционная БД</a><span class="time">15 мин</span></li>
+              <li><a href="urok.html">Таблицы и типы данных</a><span class="time">20 мин</span></li>
+              <li><a href="urok.html">Первичный ключ</a><span class="time">25 мин</span></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <b>02</b>
+            <h3>Связи и проектирование</h3>
+            <p>Связи один-ко-многим, многие-ко-многим, нормализация.</p>
+            <ul class="lesson-list">
+              <li><a href="urok.html">Связи между таблицами</a><span class="time">25 мин</span></li>
+              <li><a href="urok.html">Нормализация</a><span class="time">30 мин</span></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <b>03</b>
+            <h3>Знакомство с SQL</h3>
+            <p>SELECT, WHERE, ORDER BY, JOIN.</p>
+            <ul class="lesson-list">
+              <li><a href="urok.html">SELECT и WHERE</a><span class="time">25 мин</span></li>
+              <li><a href="urok.html">JOIN и работа со связями</a><span class="time">30 мин</span></li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- Мини-практика -->
+        <section class="side-block blue" style="margin-top:24px">
+          <h3>Мини-практика</h3>
+          <p>SELECT * FROM students WHERE class = '11A';</p>
+        </section>
+      </div>
+
+      <!-- Боковая панель -->
+      <aside>
+        <div class="dark-card">
+          <h3>Твой путь к результату</h3>
+          <div class="big-num">0%</div>
+          <div class="progress"><span style="width:0%"></span></div>
+          <p style="font-size:.8rem">Пройдено 0 из 10 уроков</p>
+          <p style="font-size:.8rem;margin-top:8px">Начни с первого урока — и уже через неделю спроектируешь свою БД.</p>
+        </div>
+
+        <div class="side-block">
+          <h3>Ты научишься</h3>
+          <ul class="lesson-list">
+            <li>✓ Проектировать таблицы</li>
+            <li>✓ Строить связи между таблицами</li>
+            <li>✓ Писать простые SQL-запросы</li>
+          </ul>
+        </div>
+
+        <div class="side-block blue">
+          <h3>Перед стартом</h3>
+          <p style="font-size:.85rem">Подойдёт базовое знание таблиц. SQL разберём с нуля.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer>
+    <div>
+      <div class="logo">DataLab</div>
+      <p>Данные понятны каждому.</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">11 класс · Информатика</a></li>
+        <li><a href="urok.html">Справочник формул</a></li>
+        <li><a href="test.html">Практикум</a></li>
+        <li><a href="kabinet.html">Мой кабинет</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+</body>
+</html>
