@@ -3,98 +3,88 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- SEO метатеги -->
   <meta name="description" content="Вход в личный кабинет DataLab">
-  <meta name="keywords" content="DataLab, вход, личный кабинет, логин, пароль">
   <title>DataLab — Вход</title>
   <link rel="icon" href="Images/favicon.png" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Шапка сайта -->
-  <header>
-    <a class="logo" href="index.html">DataLab</a>
-    <nav>
-      <ul>
-        <li><a href="index.html">Главная</a></li>
-        <li><a href="tables.html">Электронные таблицы</a></li>
-        <li><a href="db.html">Базы данных</a></li>
-        <li><a href="test.html">Практикум и тесты</a></li>
-      </ul>
-    </nav>
-    <div class="header-right">
-      <input class="search" type="search" placeholder="Поиск по курсу...">
-      <a class="btn btn-ghost" href="kabinet.html">Мой кабинет ↗</a>
-      <a class="btn-login" href="login.html">Вход</a>
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">DataLab</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="tables.html">Электронные таблицы</a></li>
+          <li class="nav-item"><a class="nav-link" href="db.html">Базы данных</a></li>
+          <li class="nav-item"><a class="nav-link" href="test.html">Практикум и тесты</a></li>
+        </ul>
+        <div class="d-flex gap-2 align-items-center flex-wrap">
+          <input class="form-control search" type="search" placeholder="Поиск по курсу..." style="width:180px">
+          <a class="btn btn-outline-primary" href="kabinet.html">Мой кабинет ↗</a>
+          <a class="btn btn-primary" href="login.html">Вход</a>
+        </div>
+      </div>
     </div>
-  </header>
+  </nav>
 
-  <!-- Основное содержимое -->
-  <main>
-    <div class="grid">
-      <!-- Форма входа -->
-      <section class="test-shell">
-        <div class="test-label">Личный кабинет</div>
-        <h1 class="test-title">Вход в DataLab</h1>
-        <p style="margin-bottom:18px">Введи email и пароль, чтобы продолжить обучение.</p>
+  <main class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-7">
+        <section class="test-shell">
+          <div class="test-label">Личный кабинет</div>
+          <h1 class="test-title">Вход в DataLab</h1>
+          <p class="mb-4">Введи email и пароль, чтобы продолжить обучение.</p>
 
-        <form action="kabinet.html" method="get">
-          <div class="login-field">
-            <span class="key">@</span>
-            <input type="email" name="email" placeholder="Email" required>
-          </div>
+          <form action="kabinet.html" method="get">
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="you@example.com" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Пароль</label>
+              <input type="password" class="form-control" placeholder="••••••••" required>
+            </div>
+            <div class="d-flex gap-2 flex-wrap">
+              <button class="btn btn-primary" type="submit">Войти</button>
+              <a class="btn btn-outline-primary" href="kabinet.html">Забыли пароль?</a>
+            </div>
+          </form>
 
-          <div class="login-field">
-            <span class="key">🔒</span>
-            <input type="password" name="password" placeholder="Пароль" required>
-          </div>
-
-          <div style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
-            <button class="btn" type="submit">Войти</button>
-            <a class="btn btn-ghost" href="kabinet.html">Забыли пароль?</a>
-          </div>
-        </form>
-
-        <p style="margin-top:18px;font-size:.85rem">
-          Нет аккаунта? <a href="kabinet.html">Зарегистрироваться</a>
-        </p>
-      </section>
-
-      <!-- Боковая панель -->
-      <aside>
-        <div class="side-block blue">
-          <h2 style="font-size:.95rem">Это демо-вход</h2>
-          <p style="font-size:.85rem">В учебной версии форма не проверяет пароль и просто ведёт в личный кабинет.</p>
-        </div>
-
-        <div class="side-block">
-          <h2 style="font-size:.95rem">Зачем нужен вход?</h2>
-          <ul class="lesson-list">
-            <li>✓ Прогресс сохраняется</li>
-            <li>✓ Доступ к тестам</li>
-            <li>✓ Достижения и баллы</li>
-          </ul>
-        </div>
-      </aside>
+          <p class="small mt-4 mb-0">
+            Нет аккаунта? <a href="kabinet.html">Зарегистрироваться</a>
+          </p>
+        </section>
+      </div>
     </div>
   </main>
 
-  <!-- Подвал сайта -->
   <footer>
-    <div>
-      <div class="logo">DataLab</div>
-      <p>Данные понятны каждому.</p>
+    <div class="container">
+      <div class="row align-items-center g-3">
+        <div class="col-md-6 text-center text-md-start">
+          <div class="logo">DataLab</div>
+          <p class="mb-0">Данные понятны каждому.</p>
+        </div>
+        <div class="col-md-6">
+          <nav>
+            <ul class="list-unstyled d-flex flex-wrap justify-content-center justify-content-md-end gap-3 mb-0">
+              <li><a href="index.html">11 класс · Информатика</a></li>
+              <li><a href="urok.html">Справочник формул</a></li>
+              <li><a href="test.html">Практикум</a></li>
+              <li><a href="kabinet.html">Мой кабинет</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
     </div>
-    <nav>
-      <ul>
-        <li><a href="index.html">11 класс · Информатика</a></li>
-        <li><a href="urok.html">Справочник формул</a></li>
-        <li><a href="test.html">Практикум</a></li>
-        <li><a href="kabinet.html">Мой кабинет</a></li>
-      </ul>
-    </nav>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

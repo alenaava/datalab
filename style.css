@@ -1,5 +1,5 @@
 /* =========================================================
-   DataLab — общая светлая тема (по макету Figma)
+   DataLab — стили (Bootstrap 5 + кастомная тема)
    ========================================================= */
 
 :root {
@@ -21,8 +21,6 @@
 
 * {
   box-sizing: border-box;
-  margin: 0;
-  padding: 0;
 }
 
 body {
@@ -48,62 +46,63 @@ img {
   display: block;
 }
 
-/* ---------- Шапка сайта ---------- */
-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  padding: 18px 72px;
-  background: var(--white);
+/* ---------- NAVBAR (Bootstrap) ---------- */
+.navbar {
+  background: var(--white) !important;
   border-bottom: 1px solid var(--line);
-  position: sticky;
-  top: 0;
-  z-index: 20;
+  padding: 14px 0;
 }
 
-.logo {
+.navbar-brand {
   font-weight: 800;
   font-size: 1.2rem;
-  color: var(--navy);
+  color: var(--navy) !important;
   letter-spacing: -0.02em;
 }
 
-nav ul {
-  list-style: none;
-  display: flex;
-  gap: 26px;
-  flex-wrap: wrap;
-}
-
-nav a {
-  color: var(--text-2);
+.nav-link {
+  color: var(--text-2) !important;
   font-size: 0.92rem;
   font-weight: 500;
 }
 
-nav a:hover,
-nav a.active {
-  color: var(--accent);
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent) !important;
 }
 
-.header-right {
-  display: flex;
-  align-items: center;
-  gap: 14px;
+/* ---------- КНОПКИ ---------- */
+.btn-primary {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #fff !important;
+  border-radius: 10px !important;
+  padding: 10px 20px !important;
+  font-weight: 600 !important;
+  font-size: 0.9rem !important;
 }
 
-.search {
-  background: var(--bg);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 8px 14px;
-  font-size: 0.85rem;
-  color: var(--text-2);
-  width: 180px;
+.btn-primary:hover {
+  background-color: var(--accent-hover) !important;
+  border-color: var(--accent-hover) !important;
 }
 
-/* ---------- Кнопки ---------- */
+.btn-outline-primary {
+  background-color: var(--white) !important;
+  color: var(--accent) !important;
+  border: 1px solid #D5D9F5 !important;
+  border-radius: 10px !important;
+  padding: 10px 20px !important;
+  font-weight: 600 !important;
+  font-size: 0.9rem !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--lavanda) !important;
+  color: var(--accent) !important;
+}
+
+/* Старые кнопки (чтобы остальные страницы не сломались) */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -134,16 +133,6 @@ nav a.active {
   color: var(--accent);
 }
 
-.btn-lav {
-  background: var(--lavanda);
-  color: var(--accent);
-}
-
-.btn-lav:hover {
-  background: #E1DDFF;
-  color: var(--accent);
-}
-
 .btn-login {
   background: var(--accent);
   color: #fff;
@@ -161,7 +150,7 @@ nav a.active {
   color: #fff;
 }
 
-/* ---------- Основной контейнер ---------- */
+/* ---------- ОСНОВНОЙ КОНТЕЙНЕР ---------- */
 main {
   max-width: 1180px;
   margin: 0 auto;
@@ -175,30 +164,33 @@ main {
   align-items: start;
 }
 
-/* ---------- Заголовки ---------- */
+/* ---------- ЗАГОЛОВКИ ---------- */
 h1 {
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-size: clamp(2rem, 4vw, 3rem) !important;
   line-height: 1.1;
   letter-spacing: -0.03em;
   margin-bottom: 16px;
+  color: var(--navy);
 }
 
 h2 {
-  font-size: 1.5rem;
+  font-size: 1.5rem !important;
   letter-spacing: -0.02em;
   margin-bottom: 12px;
+  color: var(--navy);
 }
 
 h3 {
   font-size: 1.05rem;
   margin-bottom: 6px;
+  color: var(--navy);
 }
 
 p {
   color: var(--text-2);
 }
 
-/* ---------- Главный баннер ---------- */
+/* ---------- ГЕРОЙ ---------- */
 .hero {
   display: grid;
   grid-template-columns: 1.1fr 1fr;
@@ -229,14 +221,18 @@ p {
   padding: 20px;
 }
 
-/* ---------- Карточки ---------- */
+/* ---------- КАРТОЧКИ ---------- */
 .card {
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 22px 24px;
+  background: #fff !important;
+  border: 1px solid var(--line) !important;
+  border-radius: var(--radius) !important;
+  padding: 0;
   margin-bottom: 18px;
   transition: 0.2s;
+}
+
+.card-body {
+  padding: 22px 24px !important;
 }
 
 .card:hover {
@@ -266,7 +262,26 @@ p {
   background: var(--blue);
 }
 
-/* ---------- Тёмная карточка прогресса ---------- */
+/* ---------- ТАБЫ ---------- */
+.nav-tabs {
+  border-bottom: 1px solid var(--line);
+}
+
+.nav-tabs .nav-link {
+  color: var(--text-2) !important;
+  border: none !important;
+  border-bottom: 2px solid transparent !important;
+  font-weight: 600;
+  border-radius: 0;
+}
+
+.nav-tabs .nav-link.active {
+  color: var(--accent) !important;
+  background: transparent;
+  border-bottom: 2px solid var(--accent) !important;
+}
+
+/* ---------- ТЕСТЫ, ТЁМНАЯ КАРТОЧКА, САЙДБАР И Т.Д. (сохранено для других страниц) ---------- */
 .dark-card {
   background: var(--navy);
   color: #fff;
@@ -305,7 +320,6 @@ p {
   border-radius: 99px;
 }
 
-/* ---------- Списки уроков ---------- */
 .lesson-list {
   list-style: none;
   padding: 0;
@@ -331,7 +345,6 @@ p {
   font-size: 0.8rem;
 }
 
-/* ---------- Боковая панель ---------- */
 aside {
   display: block;
 }
@@ -358,7 +371,7 @@ aside {
   border-color: transparent;
 }
 
-/* ---------- Тест ---------- */
+/* ---------- ТЕСТ ---------- */
 .test-shell {
   background: #fff;
   border: 1px solid var(--line);
@@ -475,7 +488,7 @@ aside {
   background: var(--accent);
 }
 
-/* ---------- Таблица результатов ---------- */
+/* ---------- ТАБЛИЦЫ ---------- */
 table {
   width: 100%;
   border-collapse: collapse;
@@ -518,7 +531,7 @@ td {
   color: var(--accent);
 }
 
-/* ---------- Профиль в кабинете ---------- */
+/* ---------- ПРОФИЛЬ ---------- */
 .profile-head {
   display: flex;
   align-items: center;
@@ -559,48 +572,7 @@ td {
   display: block;
 }
 
-/* ---------- Таблица в уроке ---------- */
-.lesson-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 12px;
-  border-radius: 12px;
-  overflow: hidden;
-}
-
-.lesson-table th {
-  background: var(--lavanda);
-}
-
-.lesson-table td {
-  font-size: 0.88rem;
-}
-
-/* ---------- Подвал ---------- */
-footer {
-  background: var(--navy);
-  color: #aab2dd;
-  padding: 36px 72px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-footer .logo {
-  color: #fff;
-}
-
-footer nav a {
-  color: #aab2dd;
-}
-
-footer nav a:hover {
-  color: #fff;
-}
-
-/* ---------- Поля формы входа ---------- */
+/* ---------- ФОРМЫ ВХОДА ---------- */
 .login-field {
   display: flex;
   align-items: center;
@@ -644,9 +616,26 @@ footer nav a:hover {
   color: var(--text-2);
 }
 
-/* =========================================================
-   СЕЛЕКТОРЫ ПО ТРЕБОВАНИЮ
-   ========================================================= */
+/* ---------- ПОДВАЛ ---------- */
+footer {
+  background: var(--navy) !important;
+  color: #aab2dd;
+  padding: 36px 0;
+}
+
+footer .logo {
+  color: #fff;
+}
+
+footer nav a {
+  color: #aab2dd;
+}
+
+footer nav a:hover {
+  color: #fff;
+}
+
+/* ---------- СЕЛЕКТОРЫ ИЗ ПРОШЛОГО ЗАДАНИЯ ---------- */
 #main-content {
   scroll-margin-top: 80px;
 }
@@ -666,101 +655,16 @@ a[target="_blank"]::after {
   font-size: 0.8em;
 }
 
-/* =========================================================
-   АДАПТИВ: ПЛАНШЕТЫ И МОБИЛЬНЫЕ (до 900px)
-   ========================================================= */
+/* ---------- АДАПТИВ ---------- */
 @media (max-width: 900px) {
-  header {
-    flex-wrap: wrap;
-    padding: 12px 14px;
-    gap: 8px;
-    justify-content: space-between;
-  }
-
-  .logo {
-    font-size: 1.05rem;
-  }
-
-  .header-right {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    width: auto;
-  }
-
-  /* Скрываем лишнее в шапке на мобилке */
-  .search,
-  .btn-ghost {
-    display: none;
-  }
-
-  .btn-login {
-    padding: 6px 12px;
-    font-size: 0.78rem;
-    white-space: nowrap;
-  }
-
-  /* Меню в одну строку с горизонтальным свайпом */
-  nav {
-    order: 3;
-    width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-  }
-
-  nav::-webkit-scrollbar {
-    display: none;
-  }
-
-  nav ul {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    gap: 8px;
-    justify-content: flex-start;
-    padding-bottom: 2px;
-  }
-
-  nav a {
-    font-size: 0.8rem;
-    padding: 5px 10px;
-    white-space: nowrap;
-    border-radius: 8px;
-    background: var(--bg);
-    display: block;
-  }
-
-  nav a.active {
-    background: var(--lavanda);
-    color: var(--accent);
-  }
-
-  main {
-    padding: 24px 14px 40px;
-  }
-
-  h1 {
-    font-size: 1.7rem;
-    text-align: center;
-  }
-
-  h2, h3 {
-    text-align: center;
-  }
-
-  p, a {
-    width: 100%;
-  }
-
-  .grid {
-    grid-template-columns: 1fr;
+  .navbar-collapse {
+    padding: 12px 0;
   }
 
   .hero {
     grid-template-columns: 1fr;
     text-align: center;
-    gap: 20px;
+    gap: 24px;
   }
 
   .hero-actions {
@@ -768,57 +672,38 @@ a[target="_blank"]::after {
   }
 
   .hero-visual {
-    max-width: 320px;
+    max-width: 360px;
     margin: 0 auto;
-    padding: 12px;
+    padding: 14px;
   }
 
   .hero-visual img {
-    max-height: 180px;
+    max-height: 200px;
     width: auto;
     margin: 0 auto;
   }
 
-  /* Исчезновение боковой панели на мобилке */
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
   aside {
     display: none;
   }
 
-  footer {
-    flex-direction: column;
+  h1, h2, h3 {
     text-align: center;
-    padding: 20px 14px;
-    gap: 14px;
   }
 
-  footer nav ul {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
+  footer {
+    text-align: center;
+    padding: 24px 0;
   }
 }
 
-/* =========================================================
-   АДАПТИВ: МОБИЛЬНЫЕ (до 600px)
-   ========================================================= */
 @media (max-width: 600px) {
-  header {
-    padding: 10px 12px;
-  }
-
-  nav a {
-    font-size: 0.75rem;
-    padding: 4px 8px;
-  }
-
-  h1 {
-    font-size: 1.4rem;
-    text-align: center;
-  }
-
-  h2 {
-    font-size: 1.1rem;
-    text-align: center;
+  main {
+    padding: 24px 14px 40px;
   }
 
   .card-2col,
@@ -826,43 +711,28 @@ a[target="_blank"]::after {
     grid-template-columns: 1fr;
   }
 
+  .btn,
+  .btn-primary,
+  .btn-outline-primary,
+  .btn-login {
+    width: 100%;
+    justify-content: center;
+  }
+
   .hero-actions {
     flex-direction: column;
     align-items: center;
   }
 
-  .btn {
-    width: 100%;
-    justify-content: center;
-  }
-
-  /* Таблицы скроллятся внутри себя, не ломая страницу */
   table {
     display: block;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
-    border-radius: 12px;
   }
 
   table thead,
   table tbody {
     min-width: 500px;
-  }
-
-  th, td {
-    white-space: nowrap;
-    padding: 8px 10px;
-    font-size: 0.78rem;
-  }
-
-  .lesson-table {
-    display: block;
-    overflow-x: auto;
-  }
-
-  .lesson-table thead,
-  .lesson-table tbody {
-    min-width: 380px;
   }
 
   .lesson-list li {
@@ -872,9 +742,7 @@ a[target="_blank"]::after {
   }
 }
 
-/* =========================================================
-   ДОСТУПНОСТЬ (Accessibility)
-   ========================================================= */
+/* ---------- ДОСТУПНОСТЬ ---------- */
 a:focus-visible,
 button:focus-visible,
 input:focus-visible {
@@ -885,20 +753,19 @@ input:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   * {
     animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
   }
 }
+/* Фиксы для Bootstrap-страниц */
+.navbar-nav {
+  list-style: none;
+  padding-left: 0;
+}
 
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
+footer .list-unstyled {
+  padding-left: 0;
+}
+
+.lesson-list {
+  padding-left: 0;
 }

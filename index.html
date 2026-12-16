@@ -3,14 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- SEO метатеги -->
   <meta name="description" content="DataLab — образовательный портал по информатике для 11 класса: электронные таблицы и базы данных">
   <meta name="keywords" content="DataLab, электронные таблицы, базы данных, информатика 11 класс, формулы, тесты">
   <title>DataLab — Главная</title>
   <link rel="icon" href="Images/favicon.png" type="image/png">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Наш CSS -->
   <link rel="stylesheet" href="style.css">
+
   <style>
-    /* Внутренние стили документа (требование задания) */
     ::selection {
       background: #5260EB;
       color: #fff;
@@ -19,111 +22,214 @@
 </head>
 <body>
 
-  <!-- Шапка сайта -->
-  <header>
-    <a class="logo" href="index.html">DataLab</a>
-    <nav>
-      <ul>
-        <li><a href="index.html" class="active">Главная</a></li>
-        <li><a href="tables.html">Электронные таблицы</a></li>
-        <li><a href="db.html">Базы данных</a></li>
-        <li><a href="test.html">Практикум и тесты</a></li>
-      </ul>
-    </nav>
-    <div class="header-right">
-      <input class="search" type="search" placeholder="Поиск по курсу...">
-      <a class="btn btn-ghost" href="kabinet.html">Мой кабинет ↗</a>
-      <a class="btn-login" href="login.html">Вход</a>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">DataLab</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="tables.html">Электронные таблицы</a></li>
+          <li class="nav-item"><a class="nav-link" href="db.html">Базы данных</a></li>
+          <li class="nav-item"><a class="nav-link" href="test.html">Практикум и тесты</a></li>
+        </ul>
+        <div class="d-flex gap-2 align-items-center flex-wrap">
+          <input class="form-control search" type="search" placeholder="Поиск по курсу..." style="width:180px">
+          <a class="btn btn-outline-primary" href="kabinet.html">Мой кабинет ↗</a>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#loginModal">Вход</button>
+        </div>
+      </div>
     </div>
-  </header>
+  </nav>
 
-  <!-- Основное содержимое -->
-  <main id="main-content">
-    <!-- Главный баннер -->
-    <section class="hero">
-      <div>
+  <!-- MAIN -->
+  <main id="main-content" class="container py-5">
+
+    <!-- HERO -->
+    <section class="row align-items-center g-5 mb-5">
+      <div class="col-lg-6 text-center text-lg-start">
         <div class="hero-kicker">Данные — твоя стихия</div>
         <h1>Разбирайся в данных.<br>Уверенно работай с таблицами</h1>
         <p>Электронные таблицы и базы данных для 11 класса. От первой формулы до собственного проекта — без скучной теории.</p>
-        <div class="hero-actions">
-          <a class="btn" href="tables.html">Начать обучение →</a>
-          <a class="btn btn-ghost" href="test.html">Пройти тест</a>
+        <div class="d-flex gap-3 mt-4 justify-content-center justify-content-lg-start flex-wrap">
+          <a class="btn btn-primary" href="tables.html">Начать обучение →</a>
+          <a class="btn btn-outline-primary" href="test.html">Пройти тест</a>
         </div>
-        <p style="margin-top:18px;font-size:.8rem">5 модулей · 18 уроков · 4 практики</p>
+        <p class="mt-3 small">5 модулей · 18 уроков · 4 практики</p>
       </div>
-      <figure class="hero-visual">
-        <img src="Images/hero-chart.png" alt="Наглядная аналитика DataLab">
-        <figcaption>Наглядная статистика прогресса обучения</figcaption>
-      </figure>
+      <div class="col-lg-6">
+        <figure class="hero-visual mb-0">
+          <img src="Images/hero-chart.png" alt="Наглядная аналитика DataLab">
+          <figcaption class="small mt-2">Наглядная статистика прогресса обучения</figcaption>
+        </figure>
+      </div>
     </section>
 
-    <!-- Направления -->
-    <section>
+    <!-- TABS -->
+    <section class="mb-5">
       <h2>Два направления. Один язык — данные.</h2>
-      <p style="margin-bottom:22px">Выбирай, с чего начать. Мы поможем разобраться шаг за шагом.</p>
-      <div class="card-2col">
-        <article class="card">
-          <div class="icon-badge">📊</div>
-          <h3>Электронные таблицы</h3>
-          <p>Формулы, функции, ссылки и визуализация. Научись считать быстро и без ошибок.</p>
-          <a class="btn btn-lav" href="tables.html" style="margin-top:14px">Открыть модуль →</a>
-        </article>
-        <article class="card">
-          <div class="icon-badge blue">{ }</div>
-          <h3>Базы данных</h3>
-          <p>Таблицы, ключи, связи и SQL-запросы. Спроектируй свою первую БД.</p>
-          <a class="btn btn-lav" href="db.html" style="margin-top:14px">Открыть модуль →</a>
-        </article>
+      <p class="mb-4">Выбирай, с чего начать. Мы поможем разобраться шаг за шагом.</p>
+
+      <ul class="nav nav-tabs mb-4" id="dirTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="tables-tab" data-bs-toggle="tab" data-bs-target="#tables-pane" type="button" role="tab">Электронные таблицы</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="db-tab" data-bs-toggle="tab" data-bs-target="#db-pane" type="button" role="tab">Базы данных</button>
+        </li>
+      </ul>
+
+      <div class="tab-content" id="dirTabsContent">
+        <div class="tab-pane fade show active" id="tables-pane" role="tabpanel">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="card h-100">
+                <div class="card-body">
+                  <div class="icon-badge">📊</div>
+                  <h3 class="card-title">Электронные таблицы</h3>
+                  <p class="card-text">Формулы, функции, ссылки и визуализация. Научись считать быстро и без ошибок.</p>
+                  <a class="btn btn-outline-primary mt-2" href="tables.html">Открыть модуль →</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card h-100">
+                <div class="card-body">
+                  <div class="icon-badge blue">{ }</div>
+                  <h3 class="card-title">Базы данных</h3>
+                  <p class="card-text">Таблицы, ключи, связи и SQL-запросы. Спроектируй свою первую БД.</p>
+                  <a class="btn btn-outline-primary mt-2" href="db.html">Открыть модуль →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="db-pane" role="tabpanel">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="card h-100">
+                <div class="card-body">
+                  <div class="icon-badge">{ }</div>
+                  <h3 class="card-title">Базы данных</h3>
+                  <p class="card-text">Реляционные таблицы, первичные ключи, связи и первые SQL-запросы.</p>
+                  <a class="btn btn-outline-primary mt-2" href="db.html">Перейти к курсу →</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card h-100">
+                <div class="card-body">
+                  <div class="icon-badge blue">🧠</div>
+                  <h3 class="card-title">Практика SQL</h3>
+                  <p class="card-text">Пиши запросы SELECT, WHERE, JOIN и закрепляй знания на мини-задачах.</p>
+                  <a class="btn btn-outline-primary mt-2" href="test.html">К практике →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Этапы -->
-    <section style="margin-top:48px">
+    <!-- ETAPY -->
+    <section class="mb-5">
       <h2>Не заучивай. Пробуй и понимай.</h2>
-      <div class="card-2col" style="margin-top:16px">
-        <article class="card">
-          <b>01</b>
-          <h3>Пойми идею</h3>
-          <p>Короткая теория без воды — только то, что нужно для задачи.</p>
-        </article>
-        <article class="card">
-          <b>02</b>
-          <h3>Попробуй сам</h3>
-          <p>Практика в браузере: вводи ответ и сразу видишь результат.</p>
-        </article>
-        <article class="card">
-          <b>03</b>
-          <h3>Проверь себя</h3>
-          <p>Мини-тесты с разбором ошибок и понятными подсказками.</p>
-        </article>
+      <div class="row g-4 mt-2">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <b>01</b>
+              <h3 class="card-title">Пойми идею</h3>
+              <p class="card-text">Короткая теория без воды — только то, что нужно для задачи.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <b>02</b>
+              <h3 class="card-title">Попробуй сам</h3>
+              <p class="card-text">Практика в браузере: вводи ответ и сразу видишь результат.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <b>03</b>
+              <h3 class="card-title">Проверь себя</h3>
+              <p class="card-text">Мини-тесты с разбором ошибок и понятными подсказками.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Баннер -->
-    <section class="side-block lav" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:32px">
+    <!-- BANNER -->
+    <section class="side-block lav d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
       <div>
         <h3>Знания становятся навыком в практике</h3>
-        <p>Реши первый тест — и увидишь, как легко всё запоминается.</p>
+        <p class="mb-0">Реши первый тест — и увидишь, как легко всё запоминается.</p>
       </div>
-      <a class="btn" href="test.html">Пройти первый тест →</a>
+      <a class="btn btn-primary" href="test.html">Пройти первый тест →</a>
     </section>
   </main>
 
-  <!-- Подвал сайта -->
+  <!-- FOOTER -->
   <footer>
-    <div>
-      <div class="logo">DataLab</div>
-      <p>Данные понятны каждому.</p>
+    <div class="container">
+      <div class="row align-items-center g-3">
+        <div class="col-md-6 text-center text-md-start">
+          <div class="logo">DataLab</div>
+          <p class="mb-0">Данные понятны каждому.</p>
+        </div>
+        <div class="col-md-6">
+          <nav>
+            <ul class="list-unstyled d-flex flex-wrap justify-content-center justify-content-md-end gap-3 mb-0">
+              <li><a href="index.html">11 класс · Информатика</a></li>
+              <li><a href="urok.html">Справочник формул</a></li>
+              <li><a href="test.html">Практикум</a></li>
+              <li><a href="kabinet.html">Мой кабинет</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
     </div>
-    <nav>
-      <ul>
-        <li><a href="index.html">11 класс · Информатика</a></li>
-        <li><a href="urok.html">Справочник формул</a></li>
-        <li><a href="test.html">Практикум</a></li>
-        <li><a href="kabinet.html">Мой кабинет</a></li>
-      </ul>
-    </nav>
   </footer>
 
+  <!-- MODAL -->
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h4 class="modal-title fs-5">Вход в DataLab</h4>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body">
+          <form action="kabinet.html" method="get">
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="you@example.com" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Пароль</label>
+              <input type="password" class="form-control" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Войти</button>
+          </form>
+          <p class="small mt-3 mb-0 text-center">
+            Нет аккаунта? <a href="login.html">Зарегистрироваться</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
